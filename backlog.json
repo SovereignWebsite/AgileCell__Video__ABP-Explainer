@@ -2,8 +2,59 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Write the brief",
+      "status": "done",
+      "note": "journalist@newsroom, in Dinis's voice, 29 Nov"
+    },
+    {
+      "id": "B2",
+      "what": "Treatment: screenplay and text storyboard by chapter",
+      "status": "done",
+      "note": "v0.3 plus the cover; notes from the journalist and c.maestro taken"
+    },
+    {
+      "id": "B3",
+      "what": "The RiskMandate look",
+      "status": "done",
+      "note": "design.c, design.md; derived colours to confirm with RiskMandate's owner"
+    },
+    {
+      "id": "B4",
+      "what": "Facts: one real named example policy and a dated no-policy count",
+      "status": "waiting",
+      "note": "asked of c.abp, 29 Nov; no reply yet"
+    },
+    {
+      "id": "B5",
+      "what": "Dinis's notes on treatment section 7 (is \"We can. This is how.\" too strong?)",
+      "status": "waiting_on_owner"
+    },
+    {
+      "id": "B6",
+      "what": "Four lab scenes: abp-rings, abp-grant, abp-barrier, abp-cell",
+      "status": "todo",
+      "note": "scene-smiths; in the studio's lab, which keeps the shared player"
+    },
+    {
+      "id": "B7",
+      "what": "v0.1: built, voiced, 7 to 10 frames per chapter, critic, six synthetic viewers, cover judged as a still",
       "status": "todo"
+    },
+    {
+      "id": "B8",
+      "what": "Versions until every viewer can say back grant, mandate, delta and barrier",
+      "status": "todo"
+    },
+    {
+      "id": "B9",
+      "what": "Dinis records the approved version; GitHub Release video-v1",
+      "status": "todo"
+    },
+    {
+      "id": "B10",
+      "what": "Vertical cut-down of chapters 1 to 3, safe area on",
+      "status": "todo",
+      "note": "after the horizontal is approved"
     }
   ]
 }

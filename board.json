@@ -2,13 +2,61 @@
   "columns": [
     "todo",
     "doing",
+    "review",
+    "waiting",
+    "waiting on owner",
     "done"
   ],
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
+      "column": "done",
       "what": "Write the brief"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "Treatment: screenplay and text storyboard by chapter"
+    },
+    {
+      "id": "B3",
+      "column": "done",
+      "what": "The RiskMandate look"
+    },
+    {
+      "id": "B4",
+      "column": "waiting",
+      "what": "Facts: one real named example policy and a dated no-policy count"
+    },
+    {
+      "id": "B5",
+      "column": "waiting on owner",
+      "what": "Dinis's notes on treatment section 7 (is \"We can. This is how.\" too strong?)"
+    },
+    {
+      "id": "B6",
+      "column": "todo",
+      "what": "Four lab scenes: abp-rings, abp-grant, abp-barrier, abp-cell"
+    },
+    {
+      "id": "B7",
+      "column": "todo",
+      "what": "v0.1: built, voiced, 7 to 10 frames per chapter, critic, six synthetic viewers, cover judged as a still"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Versions until every viewer can say back grant, mandate, delta and barrier"
+    },
+    {
+      "id": "B9",
+      "column": "todo",
+      "what": "Dinis records the approved version; GitHub Release video-v1"
+    },
+    {
+      "id": "B10",
+      "column": "todo",
+      "what": "Vertical cut-down of chapters 1 to 3, safe area on"
     }
   ]
 }
