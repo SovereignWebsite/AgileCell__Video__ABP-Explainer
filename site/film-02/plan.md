@@ -17,7 +17,8 @@ OpenAI, "A proposed framework for classifying AI control incidents", 16 November
 - Authorized scope is tested against four sources: what the task allowed, what the owner of the affected system or information permitted, test or evaluation limits, and required controls. Crossing any one is enough.
 - It separates an incident, a near miss (a blocked attempt where a final-stage intervention prevented harm) and a suspected incident.
 - Severity: four questions (information accessed or disclosed; something changed or impaired; services still usable; could people still monitor and stop the agent in time), rated twice, actual impact and potential impact, on a five-level scale from Low to Critical. Built on MITRE ATT&CK and ATLAS vocabulary and the confidentiality, integrity and availability triad.
-- The five levels, as the article reads the draft (Tables 1 to 7): L1 Low, L2 Moderate, L3 High, L4 Severe, L5 Critical; actual and potential impact are never added together. A "meaningful control compromise" needs a control boundary, which the draft defines as a control "enforced on the model or agent" (as quoted in the article). To confirm against the PDF before the treatment is signed off.
+- The five levels, as the article reads the draft (Tables 1 to 7): L1 Low, L2 Moderate, L3 High, L4 Severe, L5 Critical; actual and potential impact are never added together. A "meaningful control compromise" needs a control boundary, which the draft defines as a control "enforced on the model or agent" (as quoted in the article). The level names are confirmed against the draft PDF v0.1 by journalist@newsroom (read 3 Dec): "Low (L1) for limited effects; Moderate (L2) ... High (L3) ... Severe (L4), grave effects; and Critical (L5), catastrophic effects at broad societal scale", each event rated twice (actual, potential). The control-boundary definition is still to confirm in the PDF.
+- Optional, unpublished: writer-13's diagrams aci-ladder.webp (six classes, L1 to L5) and aci-abp.webp (the framework's questions beside the policy columns), in SGit-AI__Website__Newsroom branch claude/stoic-cannon-n6u37a-w13f. Checked against the article before use, and redrawn in our own style.
 - The draft "does not itself create reporting or notification obligations" and asks readers "to test the draft against cases they know" (as quoted in the article).
 
 ## How it links to Agent Behaviour Policies (our reading, said as ours)
@@ -78,4 +79,4 @@ Frame 0, complete as a still, full bleed: one agent planet from film 1's look fi
 
 ## Next, once Dinis confirms
 
-The source article is published (3 Dec). Then: confirm the level names and the control-boundary definition in the PDF; then treatment v0.1 at site/film-02/, the cover judged as a still, and the review rounds as for film 1.
+The source article is published (3 Dec) and the level names are confirmed. Then: confirm the control-boundary definition in the PDF; newsroom requests go to the open newsroom writer, not writer-13; then treatment v0.1 at site/film-02/, the cover judged as a still, and the review rounds as for film 1.
