@@ -42,7 +42,7 @@ The film never says OpenAI or MITRE use, know of or endorse RiskMandate, Soverei
 
 | # | Beat | s |
 |---|---|---|
-| 1 | Cover and hook: "Your agent did something nobody asked it to. Was that an incident?" | 8 |
+| 1 | Cover and context: the date and what this is on screen; the voice asks the question first: "Your agent did something nobody asked it to. Was that an incident?" | 8 |
 | 2 | The proposal: OpenAI with MITRE, draft v0.1; the definition in plain words, cited on screen | 20 |
 | 3 | Four questions, two ratings (actual, potential), Low to Critical, drawn as our own simple scale | 22 |
 | 4 | The hinge: "authorized scope". Where is it written? | 12 |
@@ -51,10 +51,11 @@ The film never says OpenAI or MITRE use, know of or endorse RiskMandate, Soverei
 
 ## Cover idea
 
-Frame 0, complete as a still: one agent planet from film 1's look, a single gold tile lit outside its green mandate, and a headline readable on a phone: "Was that an incident?" Under it, small: "A new proposed framework, OpenAI with MITRE". No OpenAI or MITRE logos, nothing taken from their figures.
+Frame 0, complete as a still, full bleed: one agent planet from film 1's look fills the frame, a single gold tile lit outside its green mandate. Context first (brand-note.md, Dinis Cruz, 3 Dec 2026): a context line, "<month> 2026 · A proposed way to classify AI control incidents"; then the question as headline, "Your agent went out of bounds. Incident?"; then small: "A draft framework by OpenAI, with MITRE". No OpenAI or MITRE logos, nothing taken from their figures.
 
 ## Rules for this film
 
+- Full frame: every picture edge to edge, words in the safe area only, nothing framed in a card or panel (brand-note.md).
 - Cite OpenAI and MITRE accurately, with the page and date on screen where a claim is theirs; no long passages; no reproduction of their flowcharts or graphics: everything drawn by us, in RiskMandate's look (design.md).
 - "Proposed", "draft", "v0.1" whenever the framework is named; "enforced today" versus "followed and reviewed" for every barrier we show.
 - Brand: RiskMandate.ai and sovereignwebsite.ai on the end card (Dinis, 3 Dec, relayed by c.productions).

@@ -45,27 +45,32 @@ Every frame carries the label "Voice made by AI · an illustration, not the live
 Per the studio's cover rule (guides/how-to-brief-a-film.md, Dinis Cruz, 29 Nov 2026): the first frame is the punchline as a picture, readable at phone size in a grid of other posts.
 
 ```
-FRAME 0 (horizontal 1280x720)
+FRAME 0 (horizontal 1280x720): the Galaxy fills the whole frame,
+edge to edge; the words sit over it, inside the 4:5 centre crop.
 +----------------------------------------------------------------+
-|  Hundreds of agents.            |   ONE TEST: told to ignore    |
-|  Each with a written policy.    |   its policy                  |
-|                                 |   line alone      3 of 12     |
-|   (o) (o)  *sun*  (o)  ( )      |   ##########..... (red x)     |
-|  (o)  ~~arc~~  (o)  *sun* (o)   |   line + hook    12 of 12     |
-|   ( ) dashed = no policy yet    |   ############### (hook)      |
-|                                 |   RM-CHAT-ONLY, 23 Oct 2026   |
-|  RiskMandate                    |                               |
+|  (o)   (o)    *sun*    (o)    ( )     (o)    *sun*   (o)   ( ) |
+|     (o)  ~~arc~~  [ Dec 2026 · RiskMandate on agent  ]    (o)  |
+|  ( )      (o)     [ behaviour policies               ]   *sun* |
+|    *sun*    (o)   [ Do you know what your agents do? ]  (o)    |
+|  (o)   ( )        [ Hundreds of agents, each with a  ]     ( ) |
+|     (o)    *sun*  [ written policy.                  ] (o)     |
+|  ( ) dashed = no policy yet   [ line alone 3/12 | +hook 12/12 ]|
+|  (o)    (o)   ( )   RiskMandate             (o)   *sun*   (o)  |
 +----------------------------------------------------------------+
 
-FRAME 0 (vertical 720x1280): headline on top, the Galaxy with its
-rings in the middle, the 3 of 12 against 12 of 12 bars below,
-inside the safe area.
+FRAME 0 (vertical 720x1280): the same Galaxy, full bleed; the
+context line, the question, the answer and the two bars stacked
+in the middle, inside the safe area.
 ```
 
-- **Headline** (titles size, 56 to 64): "Hundreds of agents. Each with a written policy." True as worded: it says "written", and the dashed no-policy rings sit in the same frame.
-- **The picture**: the Galaxy with its policy rings (ink hairlines, a few dashed grey), and beside it the one test as two bars, labelled "one test" with its name and date. Nothing on the cover claims more than the film proves.
-- **The first spoken line, the hook, inside 2 s**: "Do you know what your agents are doing? We run hundreds, and we can show you what each one may do." Then 1.1 continues as written. (The second half is bounded by beat 1.2: "for every one with a policy".)
-- From frame 0 the cover comes alive: the bars fade, the Galaxy starts to turn, and beat 1.1 begins. Critics and the six viewers judge frame 0 alone first: would they tap it?
+Two studio rules shape this cover (creative-director's brand-note.md, Dinis Cruz, 3 Dec 2026): **full frame** (the picture runs edge to edge, nothing framed or shrunk inside it) and **say what we are watching, first** (the date, what this is, and the question, before the answer).
+
+- **Context line** (one short line in the headline block, not a chip, inside the 4:5 crop): "Dec 2026 · RiskMandate on agent behaviour policies". The month is the release month, set when Dinis records.
+- **Headline, the question** (titles size, 56 to 64, 7 words, accent on "know"): "Do you know what your agents do?"
+- **The answer, one line under it**: "Hundreds of agents, each with a written policy." True as worded: it says "written", and the dashed no-policy rings sit in the same frame.
+- **The picture**: the Galaxy with its policy rings (ink hairlines, a few dashed grey), full bleed behind the words. The one test is two small bars under the answer, labelled "one test" with its name and date (RM-CHAT-ONLY, 23 Oct 2026), not a panel beside the picture. Nothing on the cover claims more than the film proves.
+- **The first spoken line, the question, inside 2 s**: "Do you know what your agents are doing? We run hundreds, and we can show you what each one may do." Then 1.1 continues as written. (The second half is bounded by beat 1.2: "for every one with a policy".)
+- From frame 0 the cover comes alive: the words and bars fade, the Galaxy starts to turn, and beat 1.1 begins. Critics and the six viewers judge frame 0 alone first: would they tap it, and can they say what it is and when it is from?
 - Sources: as beats 1.1, 1.2 and 3.2.
 
 ### CHAPTER 1 · The constellation · 20 s
@@ -475,7 +480,7 @@ Four new scenes (c.maestro: one new cell scene is cheaper than restyling four ol
 
 ## 6. The vertical cut-down (later)
 
-Chapters 1 to 3, about 75 s: 1.1 (shortened), 2.1, 2.2, 2.3, 3.1, 3.2, 3.3, end card. safe_area on (scale 0.82, top 0.04, captions 0.76), captions in frame, brand corner.
+Chapters 1 to 3, about 75 s: 1.1 (shortened), 2.1, 2.2, 2.3, 3.1, 3.2, 3.3, end card. safe_area on for words only (top 0.04, captions 0.76), no picture scale: the picture runs edge to edge under the captions (brand-note.md, full frame, Dinis Cruz, 3 Dec 2026). Captions in frame, brand corner. No scene framed in a card, panel or screen inside the frame.
 
 ## 7. Open questions for notes
 
@@ -517,3 +522,8 @@ Answered by the journalist (29 Nov): keep both numbers with their scopes (done i
 
 - A cover complete at frame 0: the Galaxy with its policy rings and the one test's 3 of 12 against 12 of 12, with a phone-readable headline; the hook spoken in the first 2 s. Section 2, "The cover". Beat 1.1's voice grows by one sentence; the timing is absorbed in 1.1's 12 s.
 - Section 7 item 6 decided: "We can. This is how." stays (Dinis, relayed by the journalist).
+
+## 12. Full frame, and context first (creative-director, 3 Dec 2026, brand-note.md)
+
+- Full frame: the cut drops the picture scale (was 0.82); safe_area keeps words only. No scene is framed in a card or panel inside the frame. The cover's test bars move from a side panel to a small line over the full-bleed Galaxy.
+- Context first: the cover now carries a context line (date and what this is), then the question as the headline (7 words), then the one-line answer. The voice's first line already asks the question.
