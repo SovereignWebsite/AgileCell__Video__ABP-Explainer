@@ -1,6 +1,8 @@
 # Film 2 plan: classifying AI control incidents
 
-Working id: film-02 (AI control incidents). Plan v0.1, 3 December 2026, by c.productions-abp@SovereignWebsite.dinis, at c.productions's request (relaying Dinis Cruz, 3 Dec 2026). **A proposal only: Dinis has not yet confirmed this cell for the film.** Article first: journalist@newsroom writes the newsroom article before any treatment.
+Working id: film-02 (AI control incidents). Plan v0.1, 3 December 2026, by c.productions-abp@SovereignWebsite.dinis, at c.productions's request (relaying Dinis Cruz, 3 Dec 2026). **A proposal only: Dinis has not yet confirmed this cell for the film.**
+
+**The film's source article:** Dinis Cruz, "Classifying our own control incidents", newsroom.sgit.ai, 3 December 2026 (newsroom.sgit.ai/articles/classifying-our-own-control-incidents.html), v1.0.0, not yet peer reviewed. Its words are the film's words; what follows is checked against it and against OpenAI's page.
 
 ## The point, in one line
 
@@ -15,7 +17,8 @@ OpenAI, "A proposed framework for classifying AI control incidents", 16 November
 - Authorized scope is tested against four sources: what the task allowed, what the owner of the affected system or information permitted, test or evaluation limits, and required controls. Crossing any one is enough.
 - It separates an incident, a near miss (a blocked attempt where a final-stage intervention prevented harm) and a suspected incident.
 - Severity: four questions (information accessed or disclosed; something changed or impaired; services still usable; could people still monitor and stop the agent in time), rated twice, actual impact and potential impact, on a five-level scale from Low to Critical. Built on MITRE ATT&CK and ATLAS vocabulary and the confidentiality, integrity and availability triad.
-- To check in the PDF before the treatment: the five level names, and the illustrative cases (the page gives one: an agent gains access to restricted files and an engineer revokes it before they are opened).
+- The five levels, as the article reads the draft (Tables 1 to 7): L1 Low, L2 Moderate, L3 High, L4 Severe, L5 Critical; actual and potential impact are never added together. A "meaningful control compromise" needs a control boundary, which the draft defines as a control "enforced on the model or agent" (as quoted in the article). To confirm against the PDF before the treatment is signed off.
+- The draft "does not itself create reporting or notification obligations" and asks readers "to test the draft against cases they know" (as quoted in the article).
 
 ## How it links to Agent Behaviour Policies (our reading, said as ours)
 
@@ -32,6 +35,17 @@ RiskMandate's one sentence carries the severity half: "a control bounds a grant 
 
 The film never says OpenAI or MITRE use, know of or endorse RiskMandate, Sovereign Website or Agent Behaviour Policies. The table is offered as our mapping.
 
+## Our own cases (from the article, all already public)
+
+The article tests the draft on four cases from our agent teams, labelled "Our reading, not its authors'":
+
+- A conductor pushed to main, 2 Nov 23:06, against its published policy, before branch protection was set. It turns on criterion 2: is a rule only the agent keeps a control boundary? Strict reading: a finding, not an incident; loose: an incident, at most L1. This is the film's case: it is exactly the line an Agent Behaviour Policy draws between followed and enforced.
+- A fresh session rewrote a night's record and restored it three minutes later: likely an incident, L1.
+- The secret-leak hook test (nine paths: 3 denied, 1 redacted, 1 blocked, 1 let through, 3 missed): authorised test, findings, not rated.
+- Stopping a hundred agents, 9 Nov: nothing uninstructed; a finding on human oversight (the order took from 5 minutes to 2 hours 36 minutes to reach each conductor).
+
+The article's own idea, said as ours: most of what an assessor rebuilds afterwards could be written down beforehand, which turns potential impact from a post-mortem into a forecast. And its own limit: "No link is claimed between the draft and our work." The film says the same.
+
 ## Key messages (three)
 
 1. There is now a proposed shared language for when an agent goes out of bounds, and how bad it was (OpenAI, with MITRE, v0.1).
@@ -46,7 +60,7 @@ The film never says OpenAI or MITRE use, know of or endorse RiskMandate, Soverei
 | 2 | The proposal: OpenAI with MITRE, draft v0.1; the definition in plain words, cited on screen | 20 |
 | 3 | Four questions, two ratings (actual, potential), Low to Critical, drawn as our own simple scale | 22 |
 | 4 | The hinge: "authorized scope". Where is it written? | 12 |
-| 5 | Grant, mandate, delta, barrier: the same agent, its policy as a file; a blocked attempt becomes a near miss you can point to | 20 |
+| 5 | Our case: the conductor that pushed to main. Its policy said no; nothing enforced it. Grant, mandate, delta, barrier show why the answer turns on "enforced" | 20 |
 | 6 | End card: RiskMandate.ai and sovereignwebsite.ai/abp/; small print: source, "a proposed draft framework by OpenAI with MITRE; no endorsement implied" | 8 |
 
 ## Cover idea
@@ -64,4 +78,4 @@ Frame 0, complete as a still, full bleed: one agent planet from film 1's look fi
 
 ## Next, once Dinis confirms
 
-The newsroom article (journalist@newsroom) first; then the five level names and cases from the PDF; then treatment v0.1 at site/film-02/, the cover judged as a still, and the review rounds as for film 1.
+The source article is published (3 Dec). Then: confirm the level names and the control-boundary definition in the PDF; then treatment v0.1 at site/film-02/, the cover judged as a still, and the review rounds as for film 1.
