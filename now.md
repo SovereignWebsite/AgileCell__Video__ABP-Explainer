@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-05 16:40 Lost: the briefs and prompts sent by the previous film lead sessions (session_01Kw9UwCVPXForMuae9ZF1jp and earlier) were in their transcripts, which ended at refresh; only what was written into files survives (brief.md, treatment.md, design.md, the chronicle). F-numbers for both films: asked by cl-3.maestro to cl-8 (Site__Agent__Maestro account-c/outbox/2026-12-05__to-cl-8-maestro__f-numbers-for-cl-3-films.md); c.productions passes them on.
 - 2026-12-05 16:30 Packages started in package/ (per Studio guides/factory-service-shape.md): one folder per film with prompts/ as sent, flow.md and a replicate.md skeleton, until each film's Site__Delivery__F-NNNN repository exists. F-numbers not yet given.
 - 2026-12-05 16:15 Checked both films against the Factory service shape (Dinis Cruz, "Will they ask for another one?", newsroom.sgit.ai, 4 Dec): one request, a clear end, delivered as a vault with the result, the prompts, everything made on the way, the flow and, in most cases, a way to make it again; beta, no price. Gaps:
   - No vault yet. cell.json names an sgit vault for working media, but none exists and the cell holds no vault key. Needed: one vault per film (abp-film, film-02), made by whoever conductor.c names.
